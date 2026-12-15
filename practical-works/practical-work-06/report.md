@@ -1,8 +1,8 @@
-# Отчет по СР6: Создание работающего прототипа
+<img width="576" height="1280" alt="photo_2026-12-15_20-17-04" src="https://github.com/user-attachments/assets/fd5dd813-9040-424f-b46d-cd199e8de975" /># Отчет по СР6: Создание работающего прототипа
 
 ## 1. Скриншоты протатипа:
-![Uploading photo_2026-12-15_20-17-04.jpg…]()
-![Uploading photo_2026-12-15_20-16-56.jpg…]()
+<img width="576" height="1280" alt="photo_2026-12-15_20-16-56" src="https://github.com/user-attachments/assets/57cc7156-cc7c-4901-9014-6898a3eaecbb" />
+<img width="576" height="1280" alt="photo_2026-12-15_20-17-04" src="https://github.com/user-attachments/assets/62c2fd7b-4306-4c94-a439-422e3c5cb45b" />
 <img width="576" height="1280" alt="photo_2026-12-15_20-16-51" src="https://github.com/user-attachments/assets/4eebf124-1d88-4eb9-acfb-b5317d56c5f0" />
 <img width="576" height="1280" alt="photo_2026-12-15_20-16-44" src="https://github.com/user-attachments/assets/6972c9e0-1b95-4f89-98ac-476ff36cbf74" />
 <img width="576" height="1280" alt="photo_2026-12-15_20-16-34" src="https://github.com/user-attachments/assets/b9098896-5cc0-4883-b231-a64f0558e474" />
