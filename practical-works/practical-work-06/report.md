@@ -1,7 +1,7 @@
 # Отчет по СР6: Создание работающего прототипа
 
 ## 1. Ссылка на прототип
-Ссылка на кликабельный прототип в Figma: (https://www.figma.com/proto/1tdYImKL6TjpptErJh5jrd/auth_screen?node-id=4-3&p=f&t=BoLLQJZv6QMB1026-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=4%3A3)
+Ссылка на кликабельный прототип: https://drive.google.com/file/d/1-_90NRG8B5lPihwKPyyYlxAE1Yuo6d-A/view?usp=sharing
 
 ## 2. Перечень реализованных функций с пояснением
 На основе требований из СР4 в прототипе реализованы следующие функции:
