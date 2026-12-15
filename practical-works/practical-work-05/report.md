@@ -55,6 +55,7 @@
 5. Скетчи (макеты) основных экранов
    
 ![Скетч авторизации](assets/auth_screen.png)
+<img width="705" height="1280" alt="menu_screen" src="https://github.com/user-attachments/assets/912d531e-a35b-4f7c-b042-2819897e3bc6" />
 ![Скетч Главного экрана](assets/main_screen.png)
 ![Скетч Экрана плеера](assets/player_screen.png)
 ![Скетч Экрана профиля](assets/profile_screen.png)
